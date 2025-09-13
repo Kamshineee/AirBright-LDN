@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="description" content="AirBright LDN helps London teens quit vaping/smoking with tools, challenges, and support links.">
+    <title>AirBright LDN - Teens for a Smoke-Free London</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body> 
+    <header class="site-header">
+        <div class="brand">
+            <img src="Copilot_20250818_113001.png" alt=""
+            class="logo" aria-hidden="true" >
+            <div>
+                <h1>AirBright LDN</h1>
+                <P class="tagline">Teens for a smoke-free London</P>
+            </div>
+        </div>
+        <nav class="nav">
+             <a href="index.html" aria-current="page">Home</a>
+             <a href="services.html">Find Help</a>
+             <a href="pledge.html">Pledge and Quiz</a>
+             <a href="dashboard.html">School Dashboard</a>
+       </nav>
+    </header> 
+
+    <section class="ticker">
+        <h3 aria-live="polite" aria-atomic="true">Live Impact Ticker</h3>
+        <div id="tickerTest" class="ticker-strip">Loading Live updates...</div>
+    </section>
+
+    <section class="features">
+        <article class="card">
+            <h3>Cost Calculator</h3>
+            <p>See how much you could make each week, month, and year by quitting.</p>
+           <form class="clac-form" id="costForm">
+            <label>Average Spend per week (£) <input type="number" id="spendPerWeek" min="0" step="0.50" placeholder="e.g 12.50" required></label>
+            <label>
+                Days since last vape/smoke (optional)
+            <input type="number" id="daysQuit" min="0" step="1" placeholder="e.g 3">
+           </label>
+           <button type="submit" class="btn">Calculate</button>
+           </form>
+           <div id="calcResult" class="calc-result" role="status" aria-live="polite"></div>
+        </article>
+
+        <article class="card">
+            <h3>School Challenge</h3>
+            <p>Join your school's AirBright Challenge. Earn badges. Win rewards</p>
+            <a class="btn" href="dashboard.html">View Dashboard</a>
+        </article>
+    </section>
+
+    <footer class="site-footer">
+        <p>&copy; 2025 AirBright LDN - Built by young innovators. Be kind to your lungs</p>
+    </footer>
+
+
+
+<script src="script.js"></script>
+</body>
+</html>

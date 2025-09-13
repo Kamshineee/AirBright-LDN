@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Pledge & Quiz — AirBright LDN</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <link rel="stylesheet" href="style.css"/>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;800&display=swap" rel="stylesheet">
+</head>
+<body>
+  <header class="site-header">
+    <div class="brand">
+      <img src="Any royalty-free city_ health-themed image.jpg" class="logo" alt="" aria-hidden="true">
+      <div>
+        <h1>AirBright LDN</h1>
+        <p class="tagline">Teens for a Smoke-Free London</p>
+      </div>
+    </div>
+    <nav class="nav">
+      <a href="index.html">Home</a>
+      <a href="services.html">Find Help</a>
+      <a href="pledge.html" aria-current="page">Pledge & Quiz</a>
+      <a href="dashboard.html">School Dashboard</a>
+    </nav>
+  </header>
+
+  <main class="container">
+    <section class="pledge card">
+      <h2>Make Your Pledge</h2>
+      <p>Commit to 7 days. We’ll track your streak on this device and you can download a simple quit plan.</p>
+
+      <form id="pledgeForm" class="pledge-form">
+        <label>
+          First name or nickname
+          <input type="text" id="pledgeName" required>
+        </label>
+        <label>
+          Start date
+          <input type="date" id="pledgeDate" required>
+        </label>
+        <button type="submit" class="btn primary">Start Pledge</button>
+      </form>
+
+      <div class="pledge-stats">
+        <p id="pledgeStatus">No active pledge yet.</p>
+        <button id="markDay" class="btn" disabled>✅ Mark Today as Clear</button>
+        <button id="downloadPlan" class="btn" disabled>⬇️ Download Quit Plan</button>
+        <button id="resetPledge" class="btn ghost" disabled>Reset</button>
+      </div>
+    </section>
+
+    <section class="quiz card">
+      <h2>Mini Quiz: Myth or Fact?</h2>
+      <p>Score 3/3 to earn an AirBright badge.</p>
+
+      <div class="quiz-q">
+        <p><strong>1.</strong> Vaping is just flavoured air.</p>
+        <div class="btn-row">
+          <button class="btn quiz-btn" data-q="1" data-a="false">Myth</button>
+          <button class="btn quiz-btn" data-q="1" data-a="true">Fact</button>
+        </div>
+      </div>
+
+      <div class="quiz-q">
+        <p><strong>2.</strong> Nicotine can be addictive for teens.</p>
+        <div class="btn-row">
+          <button class="btn quiz-btn" data-q="2" data-a="true">Myth</button>
+          <button class="btn quiz-btn" data-q="2" data-a="false">Fact</button>
+        </div>
+      </div>
+
+      <div class="quiz-q">
+        <p><strong>3.</strong> Quitting can save hundreds of pounds a year.</p>
+        <div class="btn-row">
+          <button class="btn quiz-btn" data-q="3" data-a="false">Myth</button>
+          <button class="btn quiz-btn" data-q="3" data-a="true">Fact</button>
+        </div>
+      </div>
+
+      <p id="quizScore" class="quiz-score" aria-live="polite">Score: 0/3</p>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>© 2025 AirBright LDN — Proud of your progress.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>School Dashboard — AirBright LDN</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <link rel="stylesheet" href="style.css"/>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;800&display=swap" rel="stylesheet">
+</head>
+<body>
+  <header class="site-header">
+    <div class="brand">
+      <img src="Copilot_20250818_113001.png" class="logo" alt="" aria-hidden="true">
+      <div>
+        <h1>AirBright LDN</h1>
+        <p class="tagline">Teens for a Smoke-Free London</p>
+      </div>
+    </div>
+    <nav class="nav">
+      <a href="index.html">Home</a>
+      <a href="services.html">Find Help</a>
+      <a href="pledge.html">Pledge & Quiz</a>
+      <a href="dashboard.html" aria-current="page">School Dashboard</a>
+    </nav>
+  </header>
+
+  <main class="container">
+    <section class="card">
+      <h2>Live School Challenge</h2>
+      <p>Submit your school and number of students pledging this week.</p>
+
+      <form id="schoolForm" class="grid two">
+        <label>
+          School name
+          <input type="text" id="schoolName" placeholder="e.g. Rochester Grammar" required>
+        </label>
+        <label>
+          New pledges this week
+          <input type="number" id="newPledges" min="0" value="0" required>
+        </label>
+        <button type="submit" class="btn">Add to Leaderboard</button>
+      </form>
+
+      <div class="grid two">
+        <div>
+          <h3>Leaderboard</h3>
+          <ol id="leaderboard"></ol>
+        </div>
+        <div>
+          <h3>Pledges Over Time</h3>
+          <canvas id="pledgeChart" width="400" height="220" aria-label="Line chart of pledges by week" role="img"></canvas>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>© 2025 AirBright LDN — Schools changing London, one day at a time.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
